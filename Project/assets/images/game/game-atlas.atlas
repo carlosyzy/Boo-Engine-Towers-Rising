@@ -1,0 +1,868 @@
+{
+ "name": "Boo Engine",
+ "image": "game-atlas.png",
+ "size": {
+  "w": 1024,
+  "h": 1523
+ },
+ "frames": {
+  "addition-a-card.png": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 200,
+    "h": 460,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 460
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 460
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 460
+   }
+  },
+  "addition-a-selected-card.png": {
+   "frame": {
+    "x": 2,
+    "y": 464,
+    "w": 200,
+    "h": 460,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 460
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 460
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 460
+   }
+  },
+  "badge.png": {
+   "frame": {
+    "x": 458,
+    "y": 440,
+    "w": 77,
+    "h": 77,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 77,
+    "h": 77
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 77,
+    "h": 77
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 78
+   }
+  },
+  "buff-a-bonus.png": {
+   "frame": {
+    "x": 2,
+    "y": 930,
+    "w": 285,
+    "h": 48,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 7,
+    "w": 285,
+    "h": 48
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 7,
+    "w": 285,
+    "h": 48
+   },
+   "sourceSize": {
+    "w": 285,
+    "h": 62
+   }
+  },
+  "buff-a-ornament.png": {
+   "frame": {
+    "x": 749,
+    "y": 1013,
+    "w": 85,
+    "h": 8,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 3,
+    "w": 85,
+    "h": 8
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 3,
+    "w": 85,
+    "h": 8
+   },
+   "sourceSize": {
+    "w": 85,
+    "h": 14
+   }
+  },
+  "buff-a-selected-card.png": {
+   "frame": {
+    "x": 848,
+    "y": 2,
+    "w": 151,
+    "h": 240,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 151,
+    "h": 240
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 151,
+    "h": 240
+   },
+   "sourceSize": {
+    "w": 151,
+    "h": 240
+   }
+  },
+  "exit.png": {
+   "frame": {
+    "x": 204,
+    "y": 2,
+    "w": 217,
+    "h": 69,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 217,
+    "h": 69
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 217,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 218,
+    "h": 70
+   }
+  },
+  "hud-health-fill.png": {
+   "frame": {
+    "x": 272,
+    "y": 993,
+    "w": 262,
+    "h": 20,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 20
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 262,
+    "h": 20
+   },
+   "sourceSize": {
+    "w": 262,
+    "h": 20
+   }
+  },
+  "hud-health-track.png": {
+   "frame": {
+    "x": 2,
+    "y": 993,
+    "w": 268,
+    "h": 26,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 268,
+    "h": 26
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 268,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 268,
+    "h": 26
+   }
+  },
+  "hud-pause.png": {
+   "frame": {
+    "x": 406,
+    "y": 248,
+    "w": 46,
+    "h": 46,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 2,
+    "y": 2,
+    "w": 46,
+    "h": 46
+   },
+   "sourceColorRect": {
+    "x": 2,
+    "y": 2,
+    "w": 46,
+    "h": 46
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 50
+   }
+  },
+  "hud-stage.png": {
+   "frame": {
+    "x": 570,
+    "y": 388,
+    "w": 276,
+    "h": 114,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 5,
+    "y": 0,
+    "w": 276,
+    "h": 114
+   },
+   "sourceColorRect": {
+    "x": 5,
+    "y": 0,
+    "w": 276,
+    "h": 114
+   },
+   "sourceSize": {
+    "w": 288,
+    "h": 118
+   }
+  },
+  "hud-wave-complete.png": {
+   "frame": {
+    "x": 547,
+    "y": 404,
+    "w": 12,
+    "h": 12,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 12,
+    "h": 12
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 14,
+    "h": 14
+   }
+  },
+  "hud-wave-current.png": {
+   "frame": {
+    "x": 547,
+    "y": 388,
+    "w": 14,
+    "h": 14,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 14,
+    "h": 14
+   },
+   "sourceSize": {
+    "w": 14,
+    "h": 14
+   }
+  },
+  "hud-wave-dot.png": {
+   "frame": {
+    "x": 547,
+    "y": 418,
+    "w": 12,
+    "h": 12,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 12,
+    "h": 12
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 12,
+    "h": 12
+   },
+   "sourceSize": {
+    "w": 14,
+    "h": 14
+   }
+  },
+  "hud-wave-line.png": {
+   "frame": {
+    "x": 272,
+    "y": 1015,
+    "w": 220,
+    "h": 2,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 220,
+    "h": 2
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 220,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 220,
+    "h": 2
+   }
+  },
+  "ic_direction_panel.png": {
+   "frame": {
+    "x": 458,
+    "y": 2,
+    "w": 384,
+    "h": 384,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 384
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 384
+   }
+  },
+  "ic_direction_point.png": {
+   "frame": {
+    "x": 406,
+    "y": 144,
+    "w": 50,
+    "h": 50,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 50
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 50,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 50,
+    "h": 50
+   }
+  },
+  "icon-monster-guide.png": {
+   "frame": {
+    "x": 406,
+    "y": 196,
+    "w": 45,
+    "h": 50,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 24,
+    "y": 13,
+    "w": 45,
+    "h": 50
+   },
+   "sourceColorRect": {
+    "x": 24,
+    "y": 13,
+    "w": 45,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 76,
+    "h": 76
+   }
+  },
+  "life-bar.png": {
+   "frame": {
+    "x": 536,
+    "y": 1013,
+    "w": 211,
+    "h": 9,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 9
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 211,
+    "h": 9
+   },
+   "sourceSize": {
+    "w": 211,
+    "h": 9
+   }
+  },
+  "life-panel.png": {
+   "frame": {
+    "x": 536,
+    "y": 993,
+    "w": 221,
+    "h": 18,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 221,
+    "h": 18
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 221,
+    "h": 18
+   },
+   "sourceSize": {
+    "w": 221,
+    "h": 18
+   }
+  },
+  "night-cloud-left.png": {
+   "frame": {
+    "x": 458,
+    "y": 388,
+    "w": 87,
+    "h": 24,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 87,
+    "h": 24
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 87,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 87,
+    "h": 24
+   }
+  },
+  "night-cloud-right.png": {
+   "frame": {
+    "x": 458,
+    "y": 414,
+    "w": 87,
+    "h": 24,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 87,
+    "h": 24
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 87,
+    "h": 24
+   },
+   "sourceSize": {
+    "w": 87,
+    "h": 24
+   }
+  },
+  "night-return-button.png": {
+   "frame": {
+    "x": 289,
+    "y": 930,
+    "w": 279,
+    "h": 61,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 279,
+    "h": 61
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 279,
+    "h": 61
+   },
+   "sourceSize": {
+    "w": 280,
+    "h": 62
+   }
+  },
+  "night-title-rule.png": {
+   "frame": {
+    "x": 2,
+    "y": 926,
+    "w": 454,
+    "h": 2,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 0,
+    "w": 454,
+    "h": 2
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 0,
+    "w": 454,
+    "h": 2
+   },
+   "sourceSize": {
+    "w": 456,
+    "h": 2
+   }
+  },
+  "player-attack-range.png": {
+   "frame": {
+    "x": 204,
+    "y": 144,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "resume.png": {
+   "frame": {
+    "x": 204,
+    "y": 73,
+    "w": 217,
+    "h": 69,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 217,
+    "h": 69
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 217,
+    "h": 69
+   },
+   "sourceSize": {
+    "w": 218,
+    "h": 70
+   }
+  },
+  "hud-stats-panel.png": {
+   "frame": {
+    "x": 2,
+    "y": 1026,
+    "w": 165,
+    "h": 371,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 371
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 371
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 371
+   }
+  },
+  "hud-stats-track.png": {
+   "frame": {
+    "x": 170,
+    "y": 1026,
+    "w": 143,
+    "h": 6,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 6
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 143,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 143,
+    "h": 6
+   }
+  },
+  "hud-stats-fill.png": {
+   "frame": {
+    "x": 170,
+    "y": 1036,
+    "w": 142,
+    "h": 6,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 142,
+    "h": 6
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 142,
+    "h": 6
+   },
+   "sourceSize": {
+    "w": 142,
+    "h": 6
+   }
+  },
+  "hud-fold-bar.png": {
+   "frame": {
+    "x": 2,
+    "y": 1401,
+    "w": 165,
+    "h": 26,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 26
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 26
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 26
+   }
+  },
+  "hud-buffs-one.png": {
+   "frame": {
+    "x": 171,
+    "y": 1401,
+    "w": 165,
+    "h": 64,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 64
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 64
+   }
+  },
+  "hud-buffs-two.png": {
+   "frame": {
+    "x": 340,
+    "y": 1401,
+    "w": 165,
+    "h": 120,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 120
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 165,
+    "h": 120
+   },
+   "sourceSize": {
+    "w": 165,
+    "h": 120
+   }
+  },
+  "hud-fold-chevron.png": {
+   "frame": {
+    "x": 509,
+    "y": 1401,
+    "w": 9,
+    "h": 7,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 7
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 9,
+    "h": 7
+   },
+   "sourceSize": {
+    "w": 9,
+    "h": 7
+   }
+  }
+ }
+}

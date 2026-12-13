@@ -1,0 +1,998 @@
+{
+ "name": "Boo Engine",
+ "image": "icons-atlas.png",
+ "size": {
+  "w": 1022,
+  "h": 1813
+ },
+ "frames": {
+  "frag-1000.png": {
+   "frame": {
+    "x": 3,
+    "y": 815,
+    "w": 192,
+    "h": 190,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 6,
+    "y": 4,
+    "w": 192,
+    "h": 190
+   },
+   "sourceColorRect": {
+    "x": 6,
+    "y": 4,
+    "w": 192,
+    "h": 190
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "frag-1001.png": {
+   "frame": {
+    "x": 199,
+    "y": 1003,
+    "w": 182,
+    "h": 188,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 5,
+    "y": 4,
+    "w": 182,
+    "h": 188
+   },
+   "sourceColorRect": {
+    "x": 5,
+    "y": 4,
+    "w": 182,
+    "h": 188
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "frag-1002.png": {
+   "frame": {
+    "x": 3,
+    "y": 1009,
+    "w": 171,
+    "h": 187,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 6,
+    "y": 3,
+    "w": 171,
+    "h": 187
+   },
+   "sourceColorRect": {
+    "x": 6,
+    "y": 3,
+    "w": 171,
+    "h": 187
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "frag-1003.png": {
+   "frame": {
+    "x": 385,
+    "y": 1003,
+    "w": 171,
+    "h": 187,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 6,
+    "y": 3,
+    "w": 171,
+    "h": 187
+   },
+   "sourceColorRect": {
+    "x": 6,
+    "y": 3,
+    "w": 171,
+    "h": 187
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "frag-weapon.png": {
+   "frame": {
+    "x": 609,
+    "y": 814,
+    "w": 199,
+    "h": 189,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 3,
+    "w": 199,
+    "h": 189
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 3,
+    "w": 199,
+    "h": 189
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-1000.png": {
+   "frame": {
+    "x": 3,
+    "y": 3,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-1001.png": {
+   "frame": {
+    "x": 207,
+    "y": 3,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-1002.png": {
+   "frame": {
+    "x": 411,
+    "y": 3,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-1003.png": {
+   "frame": {
+    "x": 615,
+    "y": 3,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3000.png": {
+   "frame": {
+    "x": 614,
+    "y": 410,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3001.png": {
+   "frame": {
+    "x": 816,
+    "y": 410,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3002.png": {
+   "frame": {
+    "x": 3,
+    "y": 411,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3003.png": {
+   "frame": {
+    "x": 205,
+    "y": 411,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3004.png": {
+   "frame": {
+    "x": 407,
+    "y": 411,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3005.png": {
+   "frame": {
+    "x": 609,
+    "y": 612,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-3006.png": {
+   "frame": {
+    "x": 811,
+    "y": 612,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4000.png": {
+   "frame": {
+    "x": 819,
+    "y": 3,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4001.png": {
+   "frame": {
+    "x": 411,
+    "y": 207,
+    "w": 199,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 199,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 199,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4002.png": {
+   "frame": {
+    "x": 614,
+    "y": 207,
+    "w": 199,
+    "h": 199,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 1,
+    "w": 199,
+    "h": 199
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 1,
+    "w": 199,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4003.png": {
+   "frame": {
+    "x": 3,
+    "y": 207,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4004.png": {
+   "frame": {
+    "x": 207,
+    "y": 207,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4005.png": {
+   "frame": {
+    "x": 817,
+    "y": 207,
+    "w": 199,
+    "h": 199,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 1,
+    "w": 199,
+    "h": 199
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 1,
+    "w": 199,
+    "h": 199
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-100000.png": {
+   "frame": {
+    "x": 3,
+    "y": 613,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-100001.png": {
+   "frame": {
+    "x": 205,
+    "y": 613,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-100002.png": {
+   "frame": {
+    "x": 407,
+    "y": 613,
+    "w": 198,
+    "h": 198,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 1,
+    "w": 198,
+    "h": 198
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-exp.png": {
+   "frame": {
+    "x": 397,
+    "y": 815,
+    "w": 191,
+    "h": 184,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 6,
+    "y": 8,
+    "w": 191,
+    "h": 184
+   },
+   "sourceColorRect": {
+    "x": 6,
+    "y": 8,
+    "w": 191,
+    "h": 184
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-gold-single.png": {
+   "frame": {
+    "x": 560,
+    "y": 1003,
+    "w": 40,
+    "h": 41,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 41
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 40,
+    "h": 41
+   },
+   "sourceSize": {
+    "w": 40,
+    "h": 41
+   }
+  },
+  "icon-gold.png": {
+   "frame": {
+    "x": 812,
+    "y": 814,
+    "w": 192,
+    "h": 192,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 5,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   },
+   "sourceColorRect": {
+    "x": 5,
+    "y": 0,
+    "w": 192,
+    "h": 192
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-power.png": {
+   "frame": {
+    "x": 199,
+    "y": 815,
+    "w": 194,
+    "h": 184,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 8,
+    "w": 194,
+    "h": 184
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 8,
+    "w": 194,
+    "h": 184
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-stamina.png": {
+   "frame": {
+    "x": 604,
+    "y": 1007,
+    "w": 165,
+    "h": 191,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 32,
+    "y": 5,
+    "w": 165,
+    "h": 191
+   },
+   "sourceColorRect": {
+    "x": 32,
+    "y": 5,
+    "w": 165,
+    "h": 191
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-4006.png": {
+   "frame": {
+    "x": 2,
+    "y": 1203,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-fire.png": {
+   "frame": {
+    "x": 2,
+    "y": 1407,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-earth.png": {
+   "frame": {
+    "x": 206,
+    "y": 1407,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-lightning.png": {
+   "frame": {
+    "x": 410,
+    "y": 1407,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-metal.png": {
+   "frame": {
+    "x": 614,
+    "y": 1407,
+    "w": 184,
+    "h": 184,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 184
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 184,
+    "h": 184
+   },
+   "sourceSize": {
+    "w": 184,
+    "h": 184
+   }
+  },
+  "icon-wood.png": {
+   "frame": {
+    "x": 818,
+    "y": 1407,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-water.png": {
+   "frame": {
+    "x": 2,
+    "y": 1611,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  },
+  "icon-wind.png": {
+   "frame": {
+    "x": 206,
+    "y": 1611,
+    "w": 200,
+    "h": 200,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 200,
+    "h": 200
+   },
+   "sourceSize": {
+    "w": 200,
+    "h": 200
+   }
+  }
+ }
+}

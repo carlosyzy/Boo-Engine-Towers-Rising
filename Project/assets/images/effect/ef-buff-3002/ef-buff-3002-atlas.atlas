@@ -1,0 +1,244 @@
+{
+  "name": "Boo Engine",
+  "image": "ef-buff-3002-atlas.png",
+  "size": {
+    "w": 483,
+    "h": 295
+  },
+  "frames": {
+    "0.png": {
+      "frame": {
+        "x": 140,
+        "y": 2,
+        "w": 126,
+        "h": 126,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 13,
+        "y": 12,
+        "w": 126,
+        "h": 126
+      },
+      "sourceColorRect": {
+        "x": 13,
+        "y": 12,
+        "w": 126,
+        "h": 126
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "1.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 136,
+        "h": 128,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 13,
+        "y": 11,
+        "w": 136,
+        "h": 128
+      },
+      "sourceColorRect": {
+        "x": 13,
+        "y": 11,
+        "w": 136,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "2.png": {
+      "frame": {
+        "x": 268,
+        "y": 2,
+        "w": 126,
+        "h": 125,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 15,
+        "y": 13,
+        "w": 126,
+        "h": 125
+      },
+      "sourceColorRect": {
+        "x": 15,
+        "y": 13,
+        "w": 126,
+        "h": 125
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "3.png": {
+      "frame": {
+        "x": 2,
+        "y": 132,
+        "w": 122,
+        "h": 122,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 18,
+        "y": 13,
+        "w": 122,
+        "h": 122
+      },
+      "sourceColorRect": {
+        "x": 18,
+        "y": 13,
+        "w": 122,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "4.png": {
+      "frame": {
+        "x": 126,
+        "y": 132,
+        "w": 123,
+        "h": 116,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 17,
+        "y": 17,
+        "w": 123,
+        "h": 116
+      },
+      "sourceColorRect": {
+        "x": 17,
+        "y": 17,
+        "w": 123,
+        "h": 116
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "5.png": {
+      "frame": {
+        "x": 251,
+        "y": 132,
+        "w": 121,
+        "h": 115,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 20,
+        "y": 17,
+        "w": 121,
+        "h": 115
+      },
+      "sourceColorRect": {
+        "x": 20,
+        "y": 17,
+        "w": 121,
+        "h": 115
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "6.png": {
+      "frame": {
+        "x": 374,
+        "y": 132,
+        "w": 107,
+        "h": 106,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 21,
+        "y": 19,
+        "w": 107,
+        "h": 106
+      },
+      "sourceColorRect": {
+        "x": 21,
+        "y": 19,
+        "w": 107,
+        "h": 106
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 150
+      }
+    },
+    "arrow-overlay.png": {
+      "frame": {
+        "x": 204,
+        "y": 256,
+        "w": 264,
+        "h": 27,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 14,
+        "y": 14,
+        "w": 264,
+        "h": 27
+      },
+      "sourceColorRect": {
+        "x": 14,
+        "y": 14,
+        "w": 264,
+        "h": 27
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 50
+      }
+    },
+    "image.png": {
+      "frame": {
+        "x": 2,
+        "y": 256,
+        "w": 200,
+        "h": 37,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 37
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 200,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 200,
+        "h": 37
+      }
+    }
+  }
+}

@@ -1,0 +1,582 @@
+{
+  "name": "Boo Engine",
+  "image": "title-logo.png",
+  "size": {
+    "w": 1736,
+    "h": 1554
+  },
+  "frames": {
+    "0.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "1.png": {
+      "frame": {
+        "x": 580,
+        "y": 2,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "2.png": {
+      "frame": {
+        "x": 1158,
+        "y": 2,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "3.png": {
+      "frame": {
+        "x": 2,
+        "y": 196,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "4.png": {
+      "frame": {
+        "x": 580,
+        "y": 196,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "5.png": {
+      "frame": {
+        "x": 1158,
+        "y": 196,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "6.png": {
+      "frame": {
+        "x": 2,
+        "y": 390,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "7.png": {
+      "frame": {
+        "x": 580,
+        "y": 390,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "8.png": {
+      "frame": {
+        "x": 1158,
+        "y": 390,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "9.png": {
+      "frame": {
+        "x": 2,
+        "y": 584,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "10.png": {
+      "frame": {
+        "x": 580,
+        "y": 584,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "11.png": {
+      "frame": {
+        "x": 1158,
+        "y": 584,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "12.png": {
+      "frame": {
+        "x": 2,
+        "y": 778,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "13.png": {
+      "frame": {
+        "x": 580,
+        "y": 778,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "14.png": {
+      "frame": {
+        "x": 1158,
+        "y": 778,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "15.png": {
+      "frame": {
+        "x": 2,
+        "y": 972,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "16.png": {
+      "frame": {
+        "x": 580,
+        "y": 972,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "17.png": {
+      "frame": {
+        "x": 1158,
+        "y": 972,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "18.png": {
+      "frame": {
+        "x": 2,
+        "y": 1166,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "19.png": {
+      "frame": {
+        "x": 580,
+        "y": 1166,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "20.png": {
+      "frame": {
+        "x": 1158,
+        "y": 1166,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    },
+    "21.png": {
+      "frame": {
+        "x": 2,
+        "y": 1360,
+        "w": 576,
+        "h": 192,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 576,
+        "h": 192
+      },
+      "sourceSize": {
+        "w": 576,
+        "h": 192
+      }
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "name": "Boo Engine",
+  "image": "ef-buff-3001-atlas.png",
+  "size": {
+    "w": 324,
+    "h": 302
+  },
+  "frames": {
+    "arrow-overlay.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 268,
+        "h": 38,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 11,
+        "y": 7,
+        "w": 268,
+        "h": 38
+      },
+      "sourceColorRect": {
+        "x": 11,
+        "y": 7,
+        "w": 268,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 50
+      }
+    },
+    "enemy-buff-root.png": {
+      "frame": {
+        "x": 2,
+        "y": 44,
+        "w": 275,
+        "h": 145,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 23,
+        "y": 9,
+        "w": 275,
+        "h": 145
+      },
+      "sourceColorRect": {
+        "x": 23,
+        "y": 9,
+        "w": 275,
+        "h": 145
+      },
+      "sourceSize": {
+        "w": 320,
+        "h": 176
+      }
+    },
+    "enemy-buff-root-air.png": {
+      "frame": {
+        "x": 2,
+        "y": 192,
+        "w": 272,
+        "h": 108,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 108
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 272,
+        "h": 108
+      },
+      "sourceSize": {
+        "w": 272,
+        "h": 108
+      }
+    }
+  }
+}

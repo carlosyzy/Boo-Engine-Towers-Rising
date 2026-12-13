@@ -1,0 +1,4804 @@
+{
+  "levels": [
+    {
+      "level": 0,
+      "map": "Map0",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -662,
+        "y": -219.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 615,
+          "y": 136
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 467,
+          "y": 302
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 577,
+          "y": -495
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -134.5,
+          "y": 356
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 655.5,
+          "y": -113.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 204.5,
+          "y": 324.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 1,
+      "map": "Map1",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": 621,
+        "y": -140.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 461.5,
+        "y": -263.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 87.5,
+          "y": 454.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -830.5,
+          "y": -221
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -577,
+          "y": -715
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -835,
+          "y": 59.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -220,
+          "y": 365
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -507.5,
+          "y": 297.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 2,
+      "map": "Map2",
+      "bg": {
+        "img": "bg1.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -588,
+        "y": 0.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -421.5,
+        "y": -80.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 500.5,
+          "y": -600.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 765.5,
+          "y": -127
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 628.5,
+          "y": 61.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 417.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 152.5,
+          "y": 311
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -101,
+          "y": 304
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 3,
+      "map": "Map3",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 569,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 447.5,
+        "y": -125.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -359,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -774.5,
+          "y": -293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -684.5,
+          "y": -3.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -574.5,
+          "y": 221
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -289.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 121,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 4,
+      "map": "Map4",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -404.5,
+        "y": 42.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -262,
+        "y": -32.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 123.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 433,
+          "y": 266
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 631,
+          "y": 138
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 639.5,
+          "y": -587
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 687,
+          "y": -351.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 736.5,
+          "y": -48.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 5,
+      "map": "Map5",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 558,
+        "y": 217.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 390.5,
+        "y": 90.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -352.5,
+          "y": -638.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -597,
+          "y": -416.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -772,
+          "y": -86.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -792.5,
+          "y": 205.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -132.5,
+          "y": 551
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -458,
+          "y": 466
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 6,
+      "map": "Map6",
+      "bg": {
+        "img": "bg3.png",
+        "x": 26.5,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -701,
+        "y": -238.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -531.5,
+        "y": -320.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 381.5,
+          "y": 495
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 500.5,
+          "y": 324.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 761,
+          "y": 104.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 747.5,
+          "y": -160.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 103.5,
+          "y": 510.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -285,
+          "y": 497
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 7,
+      "map": "Map7",
+      "bg": {
+        "img": "bg5.png",
+        "x": -16,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 686,
+        "y": 60.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 530.5,
+        "y": -9.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -740.5,
+          "y": 246
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 215.5,
+          "y": 468
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -720.5,
+          "y": -450
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -828.5,
+          "y": -75
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -94.5,
+          "y": 463.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -422,
+          "y": 398.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 8,
+      "map": "Map8",
+      "bg": {
+        "img": "bg4.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -422,
+        "y": -68.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -278.5,
+        "y": -169.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 437.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 698,
+          "y": 95.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 844,
+          "y": -207.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 806,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 81,
+          "y": 418.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -173,
+          "y": 403
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 9,
+      "map": "Map9",
+      "bg": {
+        "img": "bg1.png",
+        "x": -1.5,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 671.5,
+        "y": -29.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 517,
+        "y": -101.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 112,
+          "y": 338
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -826,
+          "y": -44
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -498.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -424,
+          "y": -685.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -700.5,
+          "y": -434.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -233.5,
+          "y": 293
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 10,
+      "map": "Map10",
+      "bg": {
+        "img": "bg5.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": 61.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -458.5,
+        "y": -31.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 514,
+          "y": 371.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 709.5,
+          "y": 91
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 770,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 723,
+          "y": -142.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 269.5,
+          "y": 492.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -157,
+          "y": 472.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 11,
+      "map": "Map11",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": 510.5,
+        "y": -382.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 365,
+        "y": -483.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -572.5,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -702.5,
+          "y": -223.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -671,
+          "y": 93
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -442,
+          "y": 241.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -191,
+          "y": 320
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 209,
+          "y": 320
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 12,
+      "map": "Map12",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": -366.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -457.5,
+        "y": -426.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 395,
+          "y": 481.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 568,
+          "y": 304
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 806,
+          "y": 57
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 776.5,
+          "y": -448
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 24.5,
+          "y": 544.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -413,
+          "y": 457
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 13,
+      "map": "Map13",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 561,
+        "y": -183.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -653,
+          "y": 255
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -301,
+          "y": 362.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -776.5,
+          "y": -326.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -6.5,
+          "y": 407.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -817,
+          "y": 52.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 375,
+          "y": 385
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 14,
+      "map": "Map14",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -497,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -359.5,
+        "y": -110.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 538.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 595,
+          "y": 23.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 664.5,
+          "y": -165
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 698,
+          "y": -468
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 260.5,
+          "y": 347
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -116.5,
+          "y": 396
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 15,
+      "map": "Map15",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": -600,
+        "y": -76.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -430.5,
+        "y": -157.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 788,
+          "y": 70.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 415.5,
+          "y": 293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 909,
+          "y": -171.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 794.5,
+          "y": -571.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 67.5,
+          "y": 387
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -251.5,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 16,
+      "map": "Map16",
+      "bg": {
+        "img": "bg4.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 579,
+        "y": -70.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 416.5,
+        "y": -145.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -644,
+          "y": 203
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -848.5,
+          "y": -77.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -846,
+          "y": -380.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -561,
+          "y": -596
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -269.5,
+          "y": 371.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 184,
+          "y": 427.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 17,
+      "map": "Map0",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -662,
+        "y": -219.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 615,
+          "y": 136
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 467,
+          "y": 302
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 577,
+          "y": -495
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -134.5,
+          "y": 356
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 655.5,
+          "y": -113.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 204.5,
+          "y": 324.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 18,
+      "map": "Map1",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": 621,
+        "y": -140.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 461.5,
+        "y": -263.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 87.5,
+          "y": 454.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -830.5,
+          "y": -221
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -577,
+          "y": -715
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -835,
+          "y": 59.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -220,
+          "y": 365
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -507.5,
+          "y": 297.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 19,
+      "map": "Map2",
+      "bg": {
+        "img": "bg1.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -588,
+        "y": 0.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -421.5,
+        "y": -80.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 500.5,
+          "y": -600.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 765.5,
+          "y": -127
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 628.5,
+          "y": 61.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 417.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 152.5,
+          "y": 311
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -101,
+          "y": 304
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 20,
+      "map": "Map3",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 569,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 447.5,
+        "y": -125.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -359,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -774.5,
+          "y": -293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -684.5,
+          "y": -3.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -574.5,
+          "y": 221
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -289.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 121,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 21,
+      "map": "Map4",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -404.5,
+        "y": 42.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -262,
+        "y": -32.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 123.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 433,
+          "y": 266
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 631,
+          "y": 138
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 639.5,
+          "y": -587
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 687,
+          "y": -351.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 736.5,
+          "y": -48.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 22,
+      "map": "Map5",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 558,
+        "y": 217.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 390.5,
+        "y": 90.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -352.5,
+          "y": -638.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -597,
+          "y": -416.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -772,
+          "y": -86.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -792.5,
+          "y": 205.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -132.5,
+          "y": 551
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -458,
+          "y": 466
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 23,
+      "map": "Map6",
+      "bg": {
+        "img": "bg3.png",
+        "x": 26.5,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -701,
+        "y": -238.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -531.5,
+        "y": -320.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 381.5,
+          "y": 495
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 500.5,
+          "y": 324.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 761,
+          "y": 104.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 747.5,
+          "y": -160.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 103.5,
+          "y": 510.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -285,
+          "y": 497
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 24,
+      "map": "Map7",
+      "bg": {
+        "img": "bg5.png",
+        "x": -16,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 686,
+        "y": 60.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 530.5,
+        "y": -9.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -740.5,
+          "y": 246
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 215.5,
+          "y": 468
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -720.5,
+          "y": -450
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -828.5,
+          "y": -75
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -94.5,
+          "y": 463.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -422,
+          "y": 398.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 25,
+      "map": "Map8",
+      "bg": {
+        "img": "bg4.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -422,
+        "y": -68.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -278.5,
+        "y": -169.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 437.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 698,
+          "y": 95.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 844,
+          "y": -207.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 806,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 81,
+          "y": 418.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -173,
+          "y": 403
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 26,
+      "map": "Map9",
+      "bg": {
+        "img": "bg1.png",
+        "x": -1.5,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 671.5,
+        "y": -29.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 517,
+        "y": -101.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 112,
+          "y": 338
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -826,
+          "y": -44
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -498.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -424,
+          "y": -685.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -700.5,
+          "y": -434.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -233.5,
+          "y": 293
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 27,
+      "map": "Map10",
+      "bg": {
+        "img": "bg5.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": 61.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -458.5,
+        "y": -31.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 514,
+          "y": 371.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 709.5,
+          "y": 91
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 770,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 723,
+          "y": -142.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 269.5,
+          "y": 492.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -157,
+          "y": 472.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 28,
+      "map": "Map11",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": 510.5,
+        "y": -382.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 365,
+        "y": -483.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -572.5,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -702.5,
+          "y": -223.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -671,
+          "y": 93
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -442,
+          "y": 241.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -191,
+          "y": 320
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 209,
+          "y": 320
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 29,
+      "map": "Map12",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": -366.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -457.5,
+        "y": -426.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 395,
+          "y": 481.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 568,
+          "y": 304
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 806,
+          "y": 57
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 776.5,
+          "y": -448
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 24.5,
+          "y": 544.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -413,
+          "y": 457
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 30,
+      "map": "Map13",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 561,
+        "y": -183.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -653,
+          "y": 255
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -301,
+          "y": 362.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -776.5,
+          "y": -326.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -6.5,
+          "y": 407.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -817,
+          "y": 52.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 375,
+          "y": 385
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 31,
+      "map": "Map14",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -497,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -359.5,
+        "y": -110.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 538.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 595,
+          "y": 23.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 664.5,
+          "y": -165
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 698,
+          "y": -468
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 260.5,
+          "y": 347
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -116.5,
+          "y": 396
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 32,
+      "map": "Map15",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": -600,
+        "y": -76.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -430.5,
+        "y": -157.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 788,
+          "y": 70.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 415.5,
+          "y": 293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 909,
+          "y": -171.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 794.5,
+          "y": -571.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 67.5,
+          "y": 387
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -251.5,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 33,
+      "map": "Map16",
+      "bg": {
+        "img": "bg4.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 579,
+        "y": -70.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 416.5,
+        "y": -145.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -644,
+          "y": 203
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -848.5,
+          "y": -77.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -846,
+          "y": -380.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -561,
+          "y": -596
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -269.5,
+          "y": 371.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 184,
+          "y": 427.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 34,
+      "map": "Map0",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -662,
+        "y": -219.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 615,
+          "y": 136
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 467,
+          "y": 302
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 577,
+          "y": -495
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -134.5,
+          "y": 356
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 655.5,
+          "y": -113.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 204.5,
+          "y": 324.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 35,
+      "map": "Map1",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": 621,
+        "y": -140.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 461.5,
+        "y": -263.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 87.5,
+          "y": 454.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -830.5,
+          "y": -221
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -577,
+          "y": -715
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -835,
+          "y": 59.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -220,
+          "y": 365
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -507.5,
+          "y": 297.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 36,
+      "map": "Map2",
+      "bg": {
+        "img": "bg1.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -588,
+        "y": 0.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -421.5,
+        "y": -80.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 500.5,
+          "y": -600.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 765.5,
+          "y": -127
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 628.5,
+          "y": 61.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 417.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 152.5,
+          "y": 311
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -101,
+          "y": 304
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 37,
+      "map": "Map3",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 569,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 447.5,
+        "y": -125.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -359,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -774.5,
+          "y": -293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -684.5,
+          "y": -3.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -574.5,
+          "y": 221
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -289.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 121,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 38,
+      "map": "Map4",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -404.5,
+        "y": 42.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -262,
+        "y": -32.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 123.5,
+          "y": 340
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 433,
+          "y": 266
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 631,
+          "y": 138
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 639.5,
+          "y": -587
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 687,
+          "y": -351.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 736.5,
+          "y": -48.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 39,
+      "map": "Map5",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 558,
+        "y": 217.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 390.5,
+        "y": 90.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -352.5,
+          "y": -638.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -597,
+          "y": -416.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -772,
+          "y": -86.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -792.5,
+          "y": 205.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -132.5,
+          "y": 551
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -458,
+          "y": 466
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 40,
+      "map": "Map6",
+      "bg": {
+        "img": "bg3.png",
+        "x": 26.5,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": -701,
+        "y": -238.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -531.5,
+        "y": -320.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 381.5,
+          "y": 495
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 500.5,
+          "y": 324.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 761,
+          "y": 104.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 747.5,
+          "y": -160.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 103.5,
+          "y": 510.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -285,
+          "y": 497
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 41,
+      "map": "Map7",
+      "bg": {
+        "img": "bg5.png",
+        "x": -16,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 686,
+        "y": 60.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 530.5,
+        "y": -9.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -740.5,
+          "y": 246
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 215.5,
+          "y": 468
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -720.5,
+          "y": -450
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -828.5,
+          "y": -75
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -94.5,
+          "y": 463.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -422,
+          "y": 398.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 42,
+      "map": "Map8",
+      "bg": {
+        "img": "bg4.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -422,
+        "y": -68.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -278.5,
+        "y": -169.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 437.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 698,
+          "y": 95.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 844,
+          "y": -207.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 806,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 81,
+          "y": 418.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -173,
+          "y": 403
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 43,
+      "map": "Map9",
+      "bg": {
+        "img": "bg1.png",
+        "x": -1.5,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 671.5,
+        "y": -29.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 517,
+        "y": -101.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 112,
+          "y": 338
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -826,
+          "y": -44
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -498.5,
+          "y": 248
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -424,
+          "y": -685.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -700.5,
+          "y": -434.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -233.5,
+          "y": 293
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 44,
+      "map": "Map10",
+      "bg": {
+        "img": "bg5.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": 61.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -458.5,
+        "y": -31.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 514,
+          "y": 371.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 709.5,
+          "y": 91
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 770,
+          "y": -584.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 723,
+          "y": -142.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 269.5,
+          "y": 492.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -157,
+          "y": 472.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 45,
+      "map": "Map11",
+      "bg": {
+        "img": "bg2.png",
+        "x": 0,
+        "y": 0,
+        "width": 2009,
+        "height": 2000
+      },
+      "home": {
+        "x": 510.5,
+        "y": -382.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": 365,
+        "y": -483.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -572.5,
+          "y": -679
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -702.5,
+          "y": -223.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -671,
+          "y": 93
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -442,
+          "y": 241.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -191,
+          "y": 320
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 209,
+          "y": 320
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 46,
+      "map": "Map12",
+      "bg": {
+        "img": "bg6.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -627,
+        "y": -366.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -457.5,
+        "y": -426.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 395,
+          "y": 481.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 568,
+          "y": 304
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 806,
+          "y": 57
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 776.5,
+          "y": -448
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 24.5,
+          "y": 544.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -413,
+          "y": 457
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 47,
+      "map": "Map13",
+      "bg": {
+        "img": "bg0.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": 561,
+        "y": -183.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -401.5,
+        "y": -273.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": -653,
+          "y": 255
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": -301,
+          "y": 362.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": -776.5,
+          "y": -326.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": -6.5,
+          "y": 407.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": -817,
+          "y": 52.5
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": 375,
+          "y": 385
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 48,
+      "map": "Map14",
+      "bg": {
+        "img": "bg7.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2000
+      },
+      "home": {
+        "x": -497,
+        "y": -43.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -359.5,
+        "y": -110.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 538.5,
+          "y": 270.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 595,
+          "y": 23.5
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 664.5,
+          "y": -165
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 698,
+          "y": -468
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 260.5,
+          "y": 347
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -116.5,
+          "y": 396
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    },
+    {
+      "level": 49,
+      "map": "Map15",
+      "bg": {
+        "img": "bg8.png",
+        "x": 0,
+        "y": 0,
+        "width": 2000,
+        "height": 2002
+      },
+      "home": {
+        "x": -600,
+        "y": -76.5,
+        "width": 660,
+        "height": 527
+      },
+      "player": {
+        "x": -430.5,
+        "y": -157.5,
+        "width": 79,
+        "height": 143
+      },
+      "nests": [
+        {
+          "nest": "Nest_0",
+          "id": 0,
+          "x": 788,
+          "y": 70.5
+        },
+        {
+          "nest": "Nest_1",
+          "id": 1,
+          "x": 415.5,
+          "y": 293
+        },
+        {
+          "nest": "Nest_2",
+          "id": 2,
+          "x": 909,
+          "y": -171.5
+        },
+        {
+          "nest": "Nest_3",
+          "id": 3,
+          "x": 794.5,
+          "y": -571.5
+        },
+        {
+          "nest": "Nest_4",
+          "id": 4,
+          "x": 67.5,
+          "y": 387
+        },
+        {
+          "nest": "Nest_5",
+          "id": 5,
+          "x": -251.5,
+          "y": 407.5
+        }
+      ],
+      "waves": [
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 0
+        },
+        {
+          "bossCount": 2
+        }
+      ],
+      "sim": {
+        "waveCount": 10
+      }
+    }
+  ]
+}

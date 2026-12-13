@@ -1,0 +1,79 @@
+[
+  {
+    "element": "metal",
+    "buffId": 3003,
+    "color": "#C6A45C",
+    "file": "images/effect/ef-buff-3003/ef-buff-3003-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3003/source/arrow-overlay.png"
+  },
+  {
+    "element": "wood",
+    "buffId": 3004,
+    "color": "#658568",
+    "file": "images/effect/ef-buff-3004/ef-buff-3004-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3004/source/arrow-overlay.png"
+  },
+  {
+    "element": "water",
+    "buffId": 3005,
+    "color": "#527C9A",
+    "file": "images/effect/ef-buff-3005/ef-buff-3005-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3005/source/arrow-overlay.png"
+  },
+  {
+    "element": "fire",
+    "buffId": 3000,
+    "color": "#B95E4B",
+    "file": "images/effect/ef-buff-3000/ef-buff-3000-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3000/source/arrow-overlay.png"
+  },
+  {
+    "element": "earth",
+    "buffId": 3001,
+    "color": "#98734F",
+    "file": "images/effect/ef-buff-3001/ef-buff-3001-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3001/source/arrow-overlay.png"
+  },
+  {
+    "element": "thunder",
+    "buffId": 3002,
+    "color": "#8C79AC",
+    "file": "images/effect/ef-buff-3002/ef-buff-3002-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3002/source/arrow-overlay.png"
+  },
+  {
+    "element": "wind",
+    "buffId": 3006,
+    "color": "#8EBAB2",
+    "file": "images/effect/ef-buff-3006/ef-buff-3006-atlas.atlas#arrow-overlay.png",
+    "size": [
+      300,
+      50
+    ],
+    "source": "images/effect/ef-buff-3006/source/arrow-overlay.png"
+  }
+]

@@ -1,0 +1,2 @@
+build.bat text eol=crlf
+package.bat text eol=crlf

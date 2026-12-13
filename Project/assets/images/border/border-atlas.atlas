@@ -1,0 +1,426 @@
+{
+ "name": "Boo Engine",
+ "image": "border-atlas.png",
+ "size": {
+  "w": 972,
+  "h": 1011
+ },
+ "frames": {
+  "frame-100.png": {
+   "frame": {
+    "x": 748,
+    "y": 3,
+    "w": 221,
+    "h": 223,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 20,
+    "y": 10,
+    "w": 221,
+    "h": 223
+   },
+   "sourceColorRect": {
+    "x": 20,
+    "y": 10,
+    "w": 221,
+    "h": 223
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-101.png": {
+   "frame": {
+    "x": 727,
+    "y": 754,
+    "w": 225,
+    "h": 245,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 9,
+    "y": 2,
+    "w": 225,
+    "h": 245
+   },
+   "sourceColorRect": {
+    "x": 9,
+    "y": 2,
+    "w": 225,
+    "h": 245
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-102.png": {
+   "frame": {
+    "x": 732,
+    "y": 509,
+    "w": 233,
+    "h": 221,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 11,
+    "y": 13,
+    "w": 233,
+    "h": 221
+   },
+   "sourceColorRect": {
+    "x": 11,
+    "y": 13,
+    "w": 233,
+    "h": 221
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-103.png": {
+   "frame": {
+    "x": 496,
+    "y": 509,
+    "w": 232,
+    "h": 241,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 9,
+    "y": 3,
+    "w": 232,
+    "h": 241
+   },
+   "sourceColorRect": {
+    "x": 9,
+    "y": 3,
+    "w": 232,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-104.png": {
+   "frame": {
+    "x": 257,
+    "y": 509,
+    "w": 235,
+    "h": 241,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 3,
+    "y": 2,
+    "w": 235,
+    "h": 241
+   },
+   "sourceColorRect": {
+    "x": 3,
+    "y": 2,
+    "w": 235,
+    "h": 241
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-105.png": {
+   "frame": {
+    "x": 734,
+    "y": 254,
+    "w": 222,
+    "h": 231,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 14,
+    "y": 5,
+    "w": 222,
+    "h": 231
+   },
+   "sourceColorRect": {
+    "x": 14,
+    "y": 5,
+    "w": 222,
+    "h": 231
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-106.png": {
+   "frame": {
+    "x": 254,
+    "y": 759,
+    "w": 239,
+    "h": 249,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 5,
+    "y": 0,
+    "w": 239,
+    "h": 249
+   },
+   "sourceColorRect": {
+    "x": 5,
+    "y": 0,
+    "w": 239,
+    "h": 249
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-107.png": {
+   "frame": {
+    "x": 496,
+    "y": 255,
+    "w": 234,
+    "h": 250,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 8,
+    "y": 0,
+    "w": 234,
+    "h": 250
+   },
+   "sourceColorRect": {
+    "x": 8,
+    "y": 0,
+    "w": 234,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-108.png": {
+   "frame": {
+    "x": 497,
+    "y": 754,
+    "w": 226,
+    "h": 244,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 12,
+    "y": 0,
+    "w": 226,
+    "h": 244
+   },
+   "sourceColorRect": {
+    "x": 12,
+    "y": 0,
+    "w": 226,
+    "h": 244
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-109.png": {
+   "frame": {
+    "x": 508,
+    "y": 3,
+    "w": 236,
+    "h": 247,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 7,
+    "y": 0,
+    "w": 236,
+    "h": 247
+   },
+   "sourceColorRect": {
+    "x": 7,
+    "y": 0,
+    "w": 236,
+    "h": 247
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-110.png": {
+   "frame": {
+    "x": 3,
+    "y": 759,
+    "w": 247,
+    "h": 245,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 0,
+    "w": 247,
+    "h": 245
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 0,
+    "w": 247,
+    "h": 245
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-111.png": {
+   "frame": {
+    "x": 256,
+    "y": 3,
+    "w": 248,
+    "h": 248,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 1,
+    "y": 0,
+    "w": 248,
+    "h": 248
+   },
+   "sourceColorRect": {
+    "x": 1,
+    "y": 0,
+    "w": 248,
+    "h": 248
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-112.png": {
+   "frame": {
+    "x": 3,
+    "y": 510,
+    "w": 250,
+    "h": 245,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 245
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 245
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-113.png": {
+   "frame": {
+    "x": 257,
+    "y": 255,
+    "w": 235,
+    "h": 250,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 11,
+    "y": 0,
+    "w": 235,
+    "h": 250
+   },
+   "sourceColorRect": {
+    "x": 11,
+    "y": 0,
+    "w": 235,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-114.png": {
+   "frame": {
+    "x": 3,
+    "y": 3,
+    "w": 249,
+    "h": 250,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 250
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 249,
+    "h": 250
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  },
+  "frame-115.png": {
+   "frame": {
+    "x": 3,
+    "y": 257,
+    "w": 250,
+    "h": 249,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 249
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 250,
+    "h": 249
+   },
+   "sourceSize": {
+    "w": 250,
+    "h": 250
+   }
+  }
+ }
+}

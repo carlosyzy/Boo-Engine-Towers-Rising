@@ -1,0 +1,150 @@
+{
+  "name": "UI",
+  "x": 0.0,
+  "y": -10.0,
+  "width": 726,
+  "height": 1286,
+  "type": "group",
+  "children": [
+    {
+      "name": "BtnChallenge",
+      "x": 0.5,
+      "y": -324.5,
+      "width": 341,
+      "height": 93,
+      "type": "merged",
+      "children": [],
+      "img": "BtnClick.png"
+    },
+    {
+      "name": "BtnTaskGet",
+      "x": -205.5,
+      "y": -510.0,
+      "width": 229,
+      "height": 106,
+      "type": "merged",
+      "children": [],
+      "img": "BtnTaskGet.png"
+    },
+    {
+      "name": "BtnNotice",
+      "x": -304.0,
+      "y": 412.0,
+      "width": 62,
+      "height": 156,
+      "type": "merged",
+      "children": [],
+      "img": "BtnNotice.png"
+    },
+    {
+      "name": "BtnSetting",
+      "x": -304.0,
+      "y": 233.0,
+      "width": 62,
+      "height": 156,
+      "type": "merged",
+      "children": [],
+      "img": "BtnSetting.png"
+    },
+    {
+      "name": "BtnTask",
+      "x": 304.0,
+      "y": 412.0,
+      "width": 62,
+      "height": 156,
+      "type": "merged",
+      "children": [],
+      "img": "BtnTask.png"
+    },
+    {
+      "name": "BtnRole",
+      "x": 304.0,
+      "y": 54.0,
+      "width": 62,
+      "height": 156,
+      "type": "merged",
+      "children": [],
+      "img": "BtnRole.png"
+    },
+    {
+      "name": "BtnHome",
+      "x": 304.0,
+      "y": 233.0,
+      "width": 62,
+      "height": 156,
+      "type": "merged",
+      "children": [],
+      "img": "BtnHome.png"
+    },
+    {
+      "name": "Level",
+      "x": -1000.0,
+      "y": 1010.0,
+      "width": 0,
+      "height": 0,
+      "type": "group",
+      "children": [
+        {
+          "name": "LevelNext",
+          "x": 1083.5,
+          "y": -1223.5,
+          "width": 49,
+          "height": 55,
+          "type": "sprite",
+          "children": [],
+          "img": "LevelNext.png"
+        },
+        {
+          "name": "LevelNow",
+          "x": 1001.5,
+          "y": -1220.5,
+          "width": 67,
+          "height": 69,
+          "type": "sprite",
+          "children": [],
+          "img": "LevelNow.png"
+        },
+        {
+          "name": "LevelPre",
+          "x": 919.0,
+          "y": -1222.5,
+          "width": 46,
+          "height": 53,
+          "type": "sprite",
+          "children": [],
+          "img": "LevelPre.png"
+        }
+      ]
+    },
+    {
+      "name": "UerInfo",
+      "x": 0.0,
+      "y": 587.5,
+      "width": 712,
+      "height": 111,
+      "type": "group",
+      "children": [
+        {
+          "name": "UerInfoPanel",
+          "x": 0.0,
+          "y": 0.0,
+          "width": 712,
+          "height": 111,
+          "type": "sprite",
+          "children": [],
+          "img": "UerInfoPanel.png"
+        }
+      ]
+    },
+    {
+      "name": "CombatPower",
+      "x": -0.5,
+      "y": 445.0,
+      "width": 255,
+      "height": 74,
+      "type": "merged",
+      "children": [],
+      "img": "CombatPower.png"
+    }
+  ]
+}

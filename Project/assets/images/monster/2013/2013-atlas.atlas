@@ -1,0 +1,608 @@
+{
+ "name": "Boo Engine",
+ "image": "2013-atlas.png",
+ "size": {
+  "w": 597,
+  "h": 1097
+ },
+ "frames": {
+  "attack_0.png": {
+   "frame": {
+    "x": 3,
+    "y": 558,
+    "w": 135,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 98,
+    "y": 12,
+    "w": 135,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 98,
+    "y": 12,
+    "w": 135,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_1.png": {
+   "frame": {
+    "x": 151,
+    "y": 377,
+    "w": 142,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 94,
+    "y": 13,
+    "w": 142,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 94,
+    "y": 13,
+    "w": 142,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_2.png": {
+   "frame": {
+    "x": 3,
+    "y": 3,
+    "w": 186,
+    "h": 187,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 50,
+    "y": 3,
+    "w": 186,
+    "h": 187
+   },
+   "sourceColorRect": {
+    "x": 50,
+    "y": 3,
+    "w": 186,
+    "h": 187
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_3.png": {
+   "frame": {
+    "x": 193,
+    "y": 3,
+    "w": 174,
+    "h": 187,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 62,
+    "y": 3,
+    "w": 174,
+    "h": 187
+   },
+   "sourceColorRect": {
+    "x": 62,
+    "y": 3,
+    "w": 174,
+    "h": 187
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_4.png": {
+   "frame": {
+    "x": 371,
+    "y": 3,
+    "w": 163,
+    "h": 182,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 74,
+    "y": 8,
+    "w": 163,
+    "h": 182
+   },
+   "sourceColorRect": {
+    "x": 74,
+    "y": 8,
+    "w": 163,
+    "h": 182
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_5.png": {
+   "frame": {
+    "x": 130,
+    "y": 918,
+    "w": 164,
+    "h": 173,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 102,
+    "y": 17,
+    "w": 164,
+    "h": 173
+   },
+   "sourceColorRect": {
+    "x": 102,
+    "y": 17,
+    "w": 164,
+    "h": 173
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_6.png": {
+   "frame": {
+    "x": 261,
+    "y": 739,
+    "w": 171,
+    "h": 174,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 101,
+    "y": 16,
+    "w": 171,
+    "h": 174
+   },
+   "sourceColorRect": {
+    "x": 101,
+    "y": 16,
+    "w": 171,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_7.png": {
+   "frame": {
+    "x": 298,
+    "y": 918,
+    "w": 153,
+    "h": 173,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 99,
+    "y": 13,
+    "w": 153,
+    "h": 173
+   },
+   "sourceColorRect": {
+    "x": 99,
+    "y": 13,
+    "w": 153,
+    "h": 173
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_8.png": {
+   "frame": {
+    "x": 436,
+    "y": 739,
+    "w": 135,
+    "h": 174,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 98,
+    "y": 12,
+    "w": 135,
+    "h": 174
+   },
+   "sourceColorRect": {
+    "x": 98,
+    "y": 12,
+    "w": 135,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "attack_9.png": {
+   "frame": {
+    "x": 441,
+    "y": 377,
+    "w": 137,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 98,
+    "y": 13,
+    "w": 137,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 98,
+    "y": 13,
+    "w": 137,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "shot-2013.png": {
+   "frame": {
+    "x": 455,
+    "y": 918,
+    "w": 132,
+    "h": 77,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 8,
+    "y": 31,
+    "w": 132,
+    "h": 77
+   },
+   "sourceColorRect": {
+    "x": 8,
+    "y": 31,
+    "w": 132,
+    "h": 77
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 140
+   }
+  },
+  "walk_0.png": {
+   "frame": {
+    "x": 3,
+    "y": 918,
+    "w": 123,
+    "h": 174,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 105,
+    "y": 14,
+    "w": 123,
+    "h": 174
+   },
+   "sourceColorRect": {
+    "x": 105,
+    "y": 14,
+    "w": 123,
+    "h": 174
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_1.png": {
+   "frame": {
+    "x": 3,
+    "y": 739,
+    "w": 128,
+    "h": 175,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 105,
+    "y": 13,
+    "w": 128,
+    "h": 175
+   },
+   "sourceColorRect": {
+    "x": 105,
+    "y": 13,
+    "w": 128,
+    "h": 175
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_10.png": {
+   "frame": {
+    "x": 409,
+    "y": 558,
+    "w": 122,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 102,
+    "y": 12,
+    "w": 122,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 102,
+    "y": 12,
+    "w": 122,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_11.png": {
+   "frame": {
+    "x": 135,
+    "y": 739,
+    "w": 122,
+    "h": 175,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 105,
+    "y": 14,
+    "w": 122,
+    "h": 175
+   },
+   "sourceColorRect": {
+    "x": 105,
+    "y": 14,
+    "w": 122,
+    "h": 175
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_2.png": {
+   "frame": {
+    "x": 142,
+    "y": 558,
+    "w": 135,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 102,
+    "y": 11,
+    "w": 135,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 102,
+    "y": 11,
+    "w": 135,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_3.png": {
+   "frame": {
+    "x": 297,
+    "y": 377,
+    "w": 140,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 98,
+    "y": 11,
+    "w": 140,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 98,
+    "y": 11,
+    "w": 140,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_4.png": {
+   "frame": {
+    "x": 142,
+    "y": 194,
+    "w": 145,
+    "h": 178,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 94,
+    "y": 12,
+    "w": 145,
+    "h": 178
+   },
+   "sourceColorRect": {
+    "x": 94,
+    "y": 12,
+    "w": 145,
+    "h": 178
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_5.png": {
+   "frame": {
+    "x": 446,
+    "y": 194,
+    "w": 148,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 91,
+    "y": 13,
+    "w": 148,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 91,
+    "y": 13,
+    "w": 148,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_6.png": {
+   "frame": {
+    "x": 291,
+    "y": 194,
+    "w": 151,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 86,
+    "y": 13,
+    "w": 151,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 86,
+    "y": 13,
+    "w": 151,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_7.png": {
+   "frame": {
+    "x": 3,
+    "y": 377,
+    "w": 144,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 90,
+    "y": 13,
+    "w": 144,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 90,
+    "y": 13,
+    "w": 144,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_8.png": {
+   "frame": {
+    "x": 3,
+    "y": 194,
+    "w": 135,
+    "h": 179,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 94,
+    "y": 11,
+    "w": 135,
+    "h": 179
+   },
+   "sourceColorRect": {
+    "x": 94,
+    "y": 11,
+    "w": 135,
+    "h": 179
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  },
+  "walk_9.png": {
+   "frame": {
+    "x": 281,
+    "y": 558,
+    "w": 124,
+    "h": 177,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 100,
+    "y": 12,
+    "w": 124,
+    "h": 177
+   },
+   "sourceColorRect": {
+    "x": 100,
+    "y": 12,
+    "w": 124,
+    "h": 177
+   },
+   "sourceSize": {
+    "w": 330,
+    "h": 200
+   }
+  }
+ }
+}

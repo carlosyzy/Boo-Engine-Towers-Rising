@@ -1,0 +1,36 @@
+{
+  "name": "Boo Engine",
+  "image": "ef-buff-3003-atlas.png",
+  "size": {
+    "w": 274,
+    "h": 44
+  },
+  "frames": {
+    "arrow-overlay.png": {
+      "frame": {
+        "x": 3,
+        "y": 3,
+        "w": 268,
+        "h": 38,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 11,
+        "y": 7,
+        "w": 268,
+        "h": 38
+      },
+      "sourceColorRect": {
+        "x": 11,
+        "y": 7,
+        "w": 268,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 300,
+        "h": 50
+      }
+    }
+  }
+}

@@ -1,0 +1,582 @@
+{
+ "name": "Boo Engine",
+ "image": "weapon-atlas.png",
+ "size": {
+  "w": 1183,
+  "h": 603
+ },
+ "frames": {
+  "10000.png": {
+   "frame": {
+    "x": 666,
+    "y": 3,
+    "w": 106,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 106,
+    "h": 350
+   }
+  },
+  "10001.png": {
+   "frame": {
+    "x": 1106,
+    "y": 3,
+    "w": 74,
+    "h": 311,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 13,
+    "w": 74,
+    "h": 311
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 13,
+    "w": 74,
+    "h": 311
+   },
+   "sourceSize": {
+    "w": 127,
+    "h": 350
+   }
+  },
+  "10002.png": {
+   "frame": {
+    "x": 301,
+    "y": 3,
+    "w": 123,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 123,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 123,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 168,
+    "h": 350
+   }
+  },
+  "10003.png": {
+   "frame": {
+    "x": 1038,
+    "y": 3,
+    "w": 64,
+    "h": 324,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 324
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 64,
+    "h": 324
+   },
+   "sourceSize": {
+    "w": 148,
+    "h": 350
+   }
+  },
+  "10004.png": {
+   "frame": {
+    "x": 428,
+    "y": 3,
+    "w": 121,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 121,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 121,
+    "h": 350
+   }
+  },
+  "10005.png": {
+   "frame": {
+    "x": 553,
+    "y": 3,
+    "w": 109,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 109,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 109,
+    "h": 350
+   }
+  },
+  "10006.png": {
+   "frame": {
+    "x": 776,
+    "y": 3,
+    "w": 71,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 71,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 71,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 154,
+    "h": 350
+   }
+  },
+  "10007.png": {
+   "frame": {
+    "x": 968,
+    "y": 3,
+    "w": 66,
+    "h": 333,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 333
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 66,
+    "h": 333
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 350
+   }
+  },
+  "10008.png": {
+   "frame": {
+    "x": 3,
+    "y": 3,
+    "w": 149,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 149,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 149,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 149,
+    "h": 350
+   }
+  },
+  "10009.png": {
+   "frame": {
+    "x": 851,
+    "y": 3,
+    "w": 113,
+    "h": 343,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 16,
+    "y": 7,
+    "w": 113,
+    "h": 343
+   },
+   "sourceColorRect": {
+    "x": 16,
+    "y": 7,
+    "w": 113,
+    "h": 343
+   },
+   "sourceSize": {
+    "w": 178,
+    "h": 350
+   }
+  },
+  "10010.png": {
+   "frame": {
+    "x": 156,
+    "y": 3,
+    "w": 141,
+    "h": 350,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 350
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 350
+   },
+   "sourceSize": {
+    "w": 141,
+    "h": 350
+   }
+  },
+  "s-10000.png": {
+   "frame": {
+    "x": 711,
+    "y": 423,
+    "w": 331,
+    "h": 58,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 9,
+    "y": 0,
+    "w": 331,
+    "h": 58
+   },
+   "sourceColorRect": {
+    "x": 9,
+    "y": 0,
+    "w": 331,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 58
+   }
+  },
+  "s-10001.png": {
+   "frame": {
+    "x": 357,
+    "y": 357,
+    "w": 350,
+    "h": 61,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 61
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 61
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 61
+   }
+  },
+  "s-10002.png": {
+   "frame": {
+    "x": 3,
+    "y": 357,
+    "w": 350,
+    "h": 62,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 62
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 62
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 62
+   }
+  },
+  "s-10003.png": {
+   "frame": {
+    "x": 357,
+    "y": 546,
+    "w": 350,
+    "h": 47,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 47
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 47
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 47
+   }
+  },
+  "s-10004.png": {
+   "frame": {
+    "x": 3,
+    "y": 546,
+    "w": 350,
+    "h": 52,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 52
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 52
+   }
+  },
+  "s-10005.png": {
+   "frame": {
+    "x": 357,
+    "y": 485,
+    "w": 350,
+    "h": 54,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 54
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 54
+   }
+  },
+  "s-10006.png": {
+   "frame": {
+    "x": 711,
+    "y": 485,
+    "w": 350,
+    "h": 54,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 54
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 54
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 54
+   }
+  },
+  "s-10007.png": {
+   "frame": {
+    "x": 711,
+    "y": 357,
+    "w": 350,
+    "h": 58,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 58
+   }
+  },
+  "s-10008.png": {
+   "frame": {
+    "x": 3,
+    "y": 423,
+    "w": 350,
+    "h": 58,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 58
+   }
+  },
+  "s-10009.png": {
+   "frame": {
+    "x": 357,
+    "y": 423,
+    "w": 350,
+    "h": 58,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 58
+   }
+  },
+  "s-10010.png": {
+   "frame": {
+    "x": 3,
+    "y": 485,
+    "w": 350,
+    "h": 57,
+    "rotated": false
+   },
+   "rotated": false,
+   "sourceColor": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 57
+   },
+   "sourceColorRect": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 57
+   }
+  }
+ }
+}

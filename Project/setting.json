@@ -1,0 +1,11 @@
+{
+    "BooEngine":"v1.0.1",
+    "AlphaTime": 0.3,
+    "Project":{
+        "name": "TowersRising",
+        "uiWidth": 720,
+        "uiHeight": 1280,
+        "uiFitMode": 1,
+        "fps": 60
+    }
+}

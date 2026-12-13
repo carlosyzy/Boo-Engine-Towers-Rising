@@ -1,0 +1,244 @@
+{
+  "name": "Boo Engine",
+  "image": "ef-recovery-atlas.png",
+  "size": {
+    "w": 458,
+    "h": 644
+  },
+  "frames": {
+    "0.png": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "1.png": {
+      "frame": {
+        "x": 154,
+        "y": 2,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "2.png": {
+      "frame": {
+        "x": 306,
+        "y": 2,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "3.png": {
+      "frame": {
+        "x": 2,
+        "y": 216,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "4.png": {
+      "frame": {
+        "x": 154,
+        "y": 216,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "5.png": {
+      "frame": {
+        "x": 306,
+        "y": 216,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "6.png": {
+      "frame": {
+        "x": 2,
+        "y": 430,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "7.png": {
+      "frame": {
+        "x": 154,
+        "y": 430,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    },
+    "8.png": {
+      "frame": {
+        "x": 306,
+        "y": 430,
+        "w": 150,
+        "h": 212,
+        "rotated": false
+      },
+      "rotated": false,
+      "sourceColor": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceColorRect": {
+        "x": 0,
+        "y": 0,
+        "w": 150,
+        "h": 212
+      },
+      "sourceSize": {
+        "w": 150,
+        "h": 212
+      }
+    }
+  }
+}
